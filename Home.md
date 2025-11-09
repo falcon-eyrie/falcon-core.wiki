@@ -1,3 +1,3 @@
 Welcome to the falcon-core wiki!
 
-The falcon-core repository on GitHub was migrated from its original repository on Bitbucket (). For the migration report see: xxx
+The falcon-core repository on GitHub was migrated from its original repository on Bitbucket (). See the [[Migration Report]].
